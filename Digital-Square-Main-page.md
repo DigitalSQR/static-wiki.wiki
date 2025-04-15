@@ -1,20 +1,5 @@
 # Welcome to the Digital Square Wiki!
 
-## 📚 Menu
-
-- [Home Page](./main-page.md)
-- [Global Goods](./Global%20Goods/global-goods-list.md)
-- [About Global Goods](./Global%20Goods/about-global-goods.md)
-- [Active Global Goods](./Global%20Goods/active-global-goods.md)
-- [Become a Global Good](./Global%20Goods/becoming-a-global-good.md)
-- [Solicitations](./main/solicitations.md)
-- [Closed Solicitations](./main/solicitations.md#closed_solicitations)
-- [Community Resources](./main/community-resources.md)
-- [Working Groups](./main/digital-health-interoperability-working-group.md)
-- [DH&I WG](./main/digital-health-interoperability-working-group.md)
-- [Gender SWG](./main/gender-small-working-group.md)
-- [Contact Us](./main/contact-us.md)
-
 Digital Square is a digital health marketplace (or 'square') where supply and demand come together to accelerate health equity. We connect health leaders with the resources necessary for digital transformation. Digital Square is housed at PATH, and supported by USAID, the Bill & Melinda Gates Foundation, and a consortium of other donors. For more Information visit our [website here.](https://digitalsquare.org)
 
 This wiki serves as a platform for technical audiences to obtain resources and information related to Digital Square's investments in global goods and other areas.
